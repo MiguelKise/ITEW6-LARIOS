@@ -1,10 +1,10 @@
 {
   "name": "student-info-app",
   "version": "1.0.0",
-  "author": "MIGUELKISE",
+  "author": "MiguelKise",
   "repository": {
     "type": "git",
-    "url": "https://github.com/MIGUELKISE/student-info-app.git"
+    "url": "https://github.com/MiguelKise/ITEW6-LARIOS.git"
   },
   "private": true,
   "type": "module",
